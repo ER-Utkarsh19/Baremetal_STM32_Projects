@@ -1,0 +1,23 @@
+# ESP-IDF specific ignores
+build/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+.ninja_deps
+.ninja_log
+
+# STM32CubeIDE specific ignores
+Debug/
+Release/
+.settings/
+.cproject
+.project
+*.launch
+
+# General Windows / IDE ignores
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
